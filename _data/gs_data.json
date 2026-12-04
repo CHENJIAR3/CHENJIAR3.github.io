@@ -21,7 +21,7 @@
   ],
   "email_domain": "@sjtu.edu.cn",
   "homepage": "https://chenjiar3.github.io/",
-  "citedby": 170,
+  "citedby": 171,
   "publications": {
     "40KXmRMAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -104,6 +104,22 @@
         "907915419719613146"
       ]
     },
+    "40KXmRMAAAAJ:Se3iqnhoufwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Joint hw/sw signal co-conditioning strategy for unobtrusive single-arm cardiac surveillance",
+        "pub_year": "2024",
+        "citation": "IEEE Transactions on Instrumentation and Measurement 74, 1-13, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "40KXmRMAAAAJ:Se3iqnhoufwC",
+      "num_citations": 9,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11441897549159463537",
+      "cites_id": [
+        "11441897549159463537"
+      ]
+    },
     "40KXmRMAAAAJ:ufrVoPGSRksC": {
       "container_type": "Publication",
       "source": "AUTHOR_PUBLICATION_ENTRY",
@@ -118,22 +134,6 @@
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1699726390338682729",
       "cites_id": [
         "1699726390338682729"
-      ]
-    },
-    "40KXmRMAAAAJ:Se3iqnhoufwC": {
-      "container_type": "Publication",
-      "source": "AUTHOR_PUBLICATION_ENTRY",
-      "bib": {
-        "title": "Joint hw/sw signal co-conditioning strategy for unobtrusive single-arm cardiac surveillance",
-        "pub_year": "2024",
-        "citation": "IEEE Transactions on Instrumentation and Measurement 74, 1-13, 2024"
-      },
-      "filled": false,
-      "author_pub_id": "40KXmRMAAAAJ:Se3iqnhoufwC",
-      "num_citations": 8,
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11441897549159463537",
-      "cites_id": [
-        "11441897549159463537"
       ]
     },
     "40KXmRMAAAAJ:eQOLeE2rZwMC": {
@@ -241,7 +241,7 @@
       "num_citations": 0
     }
   },
-  "citedby5y": 170,
+  "citedby5y": 171,
   "hindex": 7,
   "hindex5y": 7,
   "i10index": 5,
@@ -254,5 +254,5 @@
     "2026": 85
   },
   "citation_source": "google_scholar",
-  "updated": "2026-12-03 18:01:40"
+  "updated": "2026-12-05 00:46:24"
 }
