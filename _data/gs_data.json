@@ -23,7 +23,7 @@
   "citedby": 322,
   "hindex": 9,
   "i10index": 9,
-  "works_count": 54,
+  "works_count": 55,
   "publications": {
     "40KXmRMAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -216,7 +216,7 @@
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:hqOjcs7Dif8C",
       "num_citations": 0,
-      "num_citations_source": "google_scholar"
+      "num_citations_source": "openalex"
     },
     "40KXmRMAAAAJ:Zph67rFs4hoC": {
       "container_type": "Publication",
@@ -258,5 +258,5 @@
       "num_citations_source": "google_scholar"
     }
   },
-  "updated": "2026-12-06 00:58:18"
+  "updated": "2026-12-07 00:57:11"
 }
