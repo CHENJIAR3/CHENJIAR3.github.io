@@ -26,6 +26,8 @@ My name is Jiarong Chen. I am currently a Ph.D. student at Shanghai Jiao Tong Un
 I have published my research findings in several international journals, including npj Digitial Medicine, Advanced Science, IEEE Journal of Biomedical and Health Informatics, Expert Systems With Applications, Biomedical Signal Processing and Control, Applied Soft Computing, IEEE Transactions on Instrumentation and Measurement, and npj Cardiovascular Health. Contact: jiarong.chen@sjtu.edu.cn
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 <strong> PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization</strong> is accepted by Sensors.
+- *2026.12*: &nbsp;🎉🎉 <strong> Robust Photoplethysmography Signal Reconstruction via Stochastic Noise-Guided Learning for Wearable Cardiovascular Monitoring</strong> is accepted by Biomedical Signal Processing and Control.
 - *2026.07*: &nbsp;🎉🎉 <strong>Soft, Multi-Wavelength Photoplethysmography Enables Reliable Neonatal Blood Pressure Monitoring via Error Stratification</strong> is accepted by Advanced Science.
 - *2026.07*: &nbsp;🎉🎉 <strong>A Multi-posture Asymmetry-aware Intelligent Bilateral Observation Dataset for Cardiovascular Monitoring</strong> is accepted by Scientific Data.
 - *2026.07*: &nbsp;🎉🎉 <strong>Large-scale bilateral cardiovascular monitoring via wearable rings</strong> is accepted by npj Digitial Medicine.
@@ -45,6 +47,14 @@ I have published my research findings in several international journals, includi
 </span>
 
 ## 2026
+---
+
+**[16] PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization**  
+Liu B, **Chen J**, Wang M, et al.
+*Sensors*, 2026, 26(24), 7848
+[Paper](https://www.mdpi.com/1424-8220/26/24/7848) ·
+[DOI]( https://doi.org/10.3390/s26247848).
+
 ---
 
 **[15] STAR-Beat: A Spatio-Temporal Attention Recurrent Framework for Lightweight and Interpretable Atrial Fibrillation Detection Using Wearable Photoplethysmography**  
