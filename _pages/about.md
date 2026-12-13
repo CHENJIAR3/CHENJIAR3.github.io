@@ -50,8 +50,8 @@ I have published my research findings in several international journals, includi
 ---
 
 **[16] PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization**  
-Liu B, **Chen J**, Wang M, et al.
-*Sensors*, 2026, 26(24), 7848
+Liu B, **Chen J**, Wang M, et al.  
+*Sensors*, 2026, 26(24), 7848   
 [Paper](https://www.mdpi.com/1424-8220/26/24/7848) ·
 [DOI]( https://doi.org/10.3390/s26247848).
 
