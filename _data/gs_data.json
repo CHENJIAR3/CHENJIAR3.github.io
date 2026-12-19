@@ -20,10 +20,10 @@
     "Cardiovascular Health",
     "Wearable Systems"
   ],
-  "citedby": 333,
-  "hindex": 9,
-  "i10index": 9,
-  "works_count": 55,
+  "citedby": 339,
+  "hindex": 10,
+  "i10index": 10,
+  "works_count": 56,
   "publications": {
     "40KXmRMAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -53,7 +53,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:UebtZRa9Y70C",
-      "num_citations": 43,
+      "num_citations": 44,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9350043175088355515",
       "cites_id": [
         "9350043175088355515"
@@ -87,7 +87,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 25,
+      "num_citations": 26,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6686988275619830636",
       "cites_id": [
         "6686988275619830636"
@@ -121,7 +121,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:Se3iqnhoufwC",
-      "num_citations": 11,
+      "num_citations": 12,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11441897549159463537",
       "cites_id": [
         "11441897549159463537"
@@ -138,7 +138,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:ufrVoPGSRksC",
-      "num_citations": 9,
+      "num_citations": 10,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1699726390338682729",
       "cites_id": [
         "1699726390338682729"
@@ -189,7 +189,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:MXK_kJrjxJIC",
-      "num_citations": 0,
+      "num_citations": 1,
       "num_citations_source": "openalex"
     },
     "40KXmRMAAAAJ:0EnyYjriUFMC": {
@@ -215,7 +215,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:hqOjcs7Dif8C",
-      "num_citations": 1,
+      "num_citations": 2,
       "num_citations_source": "openalex"
     },
     "40KXmRMAAAAJ:Zph67rFs4hoC": {
@@ -258,5 +258,5 @@
       "num_citations_source": "google_scholar"
     }
   },
-  "updated": "2026-12-18 22:51:11"
+  "updated": "2026-12-19 21:59:25"
 }
