@@ -20,10 +20,10 @@
     "Cardiovascular Health",
     "Wearable Systems"
   ],
-  "citedby": 339,
+  "citedby": 330,
   "hindex": 10,
   "i10index": 10,
-  "works_count": 56,
+  "works_count": 55,
   "publications": {
     "40KXmRMAAAAJ:u5HHmVD_uO8C": {
       "container_type": "Publication",
@@ -258,5 +258,5 @@
       "num_citations_source": "google_scholar"
     }
   },
-  "updated": "2026-12-19 21:59:25"
+  "updated": "2026-12-22 01:46:18"
 }
