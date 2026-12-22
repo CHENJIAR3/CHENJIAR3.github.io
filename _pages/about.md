@@ -47,8 +47,14 @@ I have published my research findings in several international journals, includi
 </span>
 
 ## 2026
----
+**[17] Robust Photoplethysmography Signal Reconstruction via Stochastic Noise-Guided Learning for Wearable Cardiovascular Monitoring**
+**Chen J**, Dai M,  Liu B, et al.   
+*Biomedical Signal Processing and Control*, 2027,133,112066.   
+[Paper](https://www.sciencedirect.com/science/article/pii/S1746809426026248).
+[Code](https://github.com/CHENJIAR3/HQPPG).
+[DOI]( https://doi.org/10.1016/j.bspc.2026.112066).
 
+---
 **[16] PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization**  
 Liu B, **Chen J**, Wang M, et al.  
 *Sensors*, 2026, 26(24), 7848   
