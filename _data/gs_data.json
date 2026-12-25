@@ -20,7 +20,7 @@
     "Cardiovascular Health",
     "Wearable Systems"
   ],
-  "citedby": 329,
+  "citedby": 332,
   "hindex": 10,
   "i10index": 10,
   "works_count": 55,
@@ -53,7 +53,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:UebtZRa9Y70C",
-      "num_citations": 44,
+      "num_citations": 46,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9350043175088355515",
       "cites_id": [
         "9350043175088355515"
@@ -87,7 +87,7 @@
       },
       "filled": false,
       "author_pub_id": "40KXmRMAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 26,
+      "num_citations": 27,
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6686988275619830636",
       "cites_id": [
         "6686988275619830636"
@@ -258,5 +258,5 @@
       "num_citations_source": "google_scholar"
     }
   },
-  "updated": "2026-12-22 23:43:43"
+  "updated": "2026-12-25 23:36:46"
 }
