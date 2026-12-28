@@ -130,6 +130,7 @@ Liu B, Wu H, Wang G, **Chen J**, et al.
 In: *2025 IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS)*,  
 2025, pp. 1–5.  
 [Paper](https://ieeexplore.ieee.org/document/11173101)
+[DOI](https://doi.org/10.1109/AICAS64808.2025.11173101)
 
 ---
 
