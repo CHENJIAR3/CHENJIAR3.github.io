@@ -28,6 +28,7 @@ I have published my research findings in several international journals, includi
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 <strong> PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization</strong> is accepted by Sensors.
 - *2026.12*: &nbsp;🎉🎉 <strong> Robust Photoplethysmography Signal Reconstruction via Stochastic Noise-Guided Learning for Wearable Cardiovascular Monitoring</strong> is accepted by Biomedical Signal Processing and Control.
+- *2026.10*: &nbsp;🎉🎉 <strong> ECG-Free Cardiovascular Timing Method with Single-Contact PPG–BCG Sensing</strong> is presented by 2026 IEEE Biomedical Circuits and Systems Conference (BioCAS). (Date of Conference: 08-10 October 2026)
 - *2026.07*: &nbsp;🎉🎉 <strong>Soft, Multi-Wavelength Photoplethysmography Enables Reliable Neonatal Blood Pressure Monitoring via Error Stratification</strong> is accepted by Advanced Science.
 - *2026.07*: &nbsp;🎉🎉 <strong>A Multi-posture Asymmetry-aware Intelligent Bilateral Observation Dataset for Cardiovascular Monitoring</strong> is accepted by Scientific Data.
 - *2026.07*: &nbsp;🎉🎉 <strong>Large-scale bilateral cardiovascular monitoring via wearable rings</strong> is accepted by npj Digital Medicine.
@@ -47,7 +48,7 @@ I have published my research findings in several international journals, includi
 </span>
 
 ## 2026
-**[17] Robust Photoplethysmography Signal Reconstruction via Stochastic Noise-Guided Learning for Wearable Cardiovascular Monitoring**
+**[18] Robust Photoplethysmography Signal Reconstruction via Stochastic Noise-Guided Learning for Wearable Cardiovascular Monitoring**
 **Chen J**, Dai M,  Liu B, et al.   
 *Biomedical Signal Processing and Control*, 2027,133,112066.   
 [Paper](https://www.sciencedirect.com/science/article/pii/S1746809426026248).
@@ -55,7 +56,7 @@ I have published my research findings in several international journals, includi
 [DOI]( https://doi.org/10.1016/j.bspc.2026.112066).
 
 ---
-**[16] PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization**  
+**[17] PPGBP-Bench: Rethinking Evaluation for Cuffless Blood Pressure Estimation—Architecture, Generalization, and Personalization**  
 Liu B, **Chen J**, Wang M, et al.  
 *Sensors*, 2026, 26(24), 7848   
 [Paper](https://www.mdpi.com/1424-8220/26/24/7848) ·
@@ -63,6 +64,13 @@ Liu B, **Chen J**, Wang M, et al.
 
 ---
 
+**[16] ECG-Free Cardiovascular Timing Method with Single-Contact PPG–BCG Sensing**  
+Yang J, **Chen J**, Liu B, et al.  
+*2026 IEEE Biomedical Circuits and Systems Conference (BioCAS)*    
+[Paper](https://ieeexplore.ieee.org/abstract/document/11835440/)
+[DOI](https://doi.org/10.1109/BioCAS72595.2026.11835440).
+
+---
 **[15] STAR-Beat: A Spatio-Temporal Attention Recurrent Framework for Lightweight and Interpretable Atrial Fibrillation Detection Using Wearable Photoplethysmography**  
 Hu M, **Chen J**, Wang G, Chen C.  
 *2026 IEEE 16th International Conference on Signal Processing, Communications and Computing (ICSPCC)*  
