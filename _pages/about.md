@@ -67,7 +67,7 @@ Liu B, **Chen J**, Wang M, et al.
 **[16] ECG-Free Cardiovascular Timing Method with Single-Contact PPG–BCG Sensing**  
 Yang J, **Chen J**, Liu B, et al.  
 *2026 IEEE Biomedical Circuits and Systems Conference (BioCAS)*    
-[Paper](https://ieeexplore.ieee.org/abstract/document/11835440/)
+[Paper](https://ieeexplore.ieee.org/abstract/document/11835440/) ·
 [DOI](https://doi.org/10.1109/BioCAS72595.2026.11835440).
 
 ---
@@ -129,7 +129,7 @@ Shanghai, China, 2026, pp. 3955–3959.
 Liu B, Wu H, Wang G, **Chen J**, et al.  
 In: *2025 IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS)*,  
 2025, pp. 1–5.  
-[Paper](https://ieeexplore.ieee.org/document/11173101)
+[Paper](https://ieeexplore.ieee.org/document/11173101) ·
 [DOI](https://doi.org/10.1109/AICAS64808.2025.11173101)
 
 ---
@@ -146,7 +146,7 @@ Wang M, Shi W, Zhang J, **Chen J**, et al.
 **Chen J**, Xia S, Shi W, et al.  
 *IEEE Journal of Biomedical and Health Informatics*, 2025.  
 [Paper](https://ieeexplore.ieee.org/document/11145800) ·
-[Code](https://github.com/CHENJIAR3/delirium_classification)
+[Code](https://github.com/CHENJIAR3/delirium_classification) ·
 [DOI](10.1109/JBHI.2025.3604448)
 
 ## 2024
